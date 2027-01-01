@@ -21,19 +21,19 @@ export default function Signature() {
             <h2 style={{ marginTop: '1rem' }}>From the <em>charcoal grill</em></h2>
           </div>
           <p className="lede" style={{ maxWidth: '40ch' }}>
-            The mixed grill is where 696 Mangal makes its name. Generous, hot
-            from the coals, and served with all the trimmings.
+            At the heart of the menu: generous platters, hot from the coals,
+            and served with salad, bread and your choice of rice or bulgur.
           </p>
         </div>
 
         <div className="signature-grid">
           <figure className="sig-main reveal">
             <img
-              src="/images/grill-tray.jpg"
-              alt="A mixed grill tray loaded with grilled shish, kofte and wings, served with rice and salad"
+              src="/images/grill-plate.jpg"
+              alt="A plate of grilled shish and kofte by the grill at 696 Mangal"
               loading="lazy"
             />
-            <figcaption className="sig-badge">Mix Grill · £22.90</figcaption>
+            <figcaption className="sig-badge">Mix Grill 2 · £22.90</figcaption>
           </figure>
 
           <div className="sig-side">
@@ -46,20 +46,19 @@ export default function Signature() {
                 <source src="/video/mixed-grill.mp4" type="video/mp4" />
                 Your browser does not support the video tag.
               </video>
-              <span className="sig-video-tag"><Play size={13} /> The Mixed Grill</span>
+              <span className="sig-video-tag"><Play size={13} /> Mixed Grill · Illustrative film</span>
             </div>
 
             <div className="sig-copy reveal" data-delay="2">
               <h3>Mix Grill 2</h3>
               <p>
-                Chicken shish, lamb shish and chicken kofte with salad, bread,
-                bulgur or rice, garlic and chilli sauce. The plate that built
-                the reputation, priced at £22.90.
+                Chicken shish, lamb shish and chicken kofte, served with salad,
+                bread, bulgur or rice, garlic and chilli sauce.
               </p>
               <div className="price-row">
                 <span className="price">{formatPrice(22.9)}</span>
-                <a className="btn btn-gold" href={SITE.ubereats} target="_blank" rel="noopener noreferrer">
-                  Order Now <ArrowUpRight size={15} />
+                <a className="btn btn-gold" href={SITE.orderUrl} target="_blank" rel="noopener noreferrer">
+                  Order Online <ArrowUpRight size={15} />
                 </a>
               </div>
             </div>
@@ -71,9 +70,9 @@ export default function Signature() {
             <a
               key={d.name}
               className="sig-list-row"
-              href={SITE.ubereats}
+              href={SITE.orderUrl}
               target="_blank" rel="noopener noreferrer"
-              aria-label={`${d.name}, ${formatPrice(d.price)}, order on Uber Eats`}
+              aria-label={`${d.name}, ${formatPrice(d.price)}. Order online`}
             >
               <span className="num">0{i + 1}</span>
               <span className="dish">{d.name}<small>{d.note}</small></span>

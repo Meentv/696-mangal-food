@@ -6,6 +6,7 @@ import Signature from './components/Signature';
 import MenuSection from './components/MenuSection';
 import Gallery from './components/Gallery';
 import Atmosphere from './components/Atmosphere';
+import Reviews from './components/Reviews';
 import { OrderBand, Contact } from './components/OrderContact';
 import Footer from './components/Footer';
 import { useReveal } from './hooks/useReveal';
@@ -56,6 +57,7 @@ export default function App() {
         <MenuSection />
         <Gallery />
         <Atmosphere />
+        <Reviews />
         <OrderBand />
         <Contact />
       </main>

@@ -9,7 +9,6 @@ export const GALLERY = [
   { src: '/images/interior.jpg', caption: 'Inside the restaurant', span: 'tall', alt: 'The restaurant interior with counter, display fridges and hanging lights' },
   { src: '/images/grill-tray.jpg', caption: 'Mix grill with rice', span: 'wide', alt: 'Mixed grill tray with rice and salad on a restaurant table' },
   { src: '/images/cold-starters.jpg', caption: 'Cold starters', span: '', alt: 'Hummus, tarama, cacik and salad bowls served with bread' },
-  { src: '/images/exterior-video-poster.jpg', caption: 'Finding us on Fulham Road', span: 'wide', alt: 'The 696 Mangal storefront seen from across Fulham Road' },
 ];
 
 export default function Gallery() {

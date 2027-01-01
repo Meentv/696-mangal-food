@@ -1,23 +1,27 @@
 import { useMemo, useState } from 'react';
-import { ArrowUpRight, Info } from 'lucide-react';
+import { ArrowUpRight, Info, Phone } from 'lucide-react';
 import { MENU, CATEGORIES, formatPrice } from '../data/menu';
 import { SITE } from '../data/site';
 
-function MenuItem({ item }) {
+function DishCard({ item }) {
   return (
-    <article className="menu-item">
-      {item.image && (
-        <div className="menu-item-media">
-          <img src={item.image} alt={item.imageAlt || item.name} loading="lazy" />
+    <article className="dish-card">
+      <div className="dish-media">
+        <img
+          src={item.image}
+          alt={item.imageAlt || item.name}
+          loading="lazy"
+          width="800"
+          height="600"
+        />
+        {item.illustrative && <span className="dish-tag">Illustrative image</span>}
+      </div>
+      <div className="dish-body">
+        <div className="dish-top">
+          <h4 className="dish-name">{item.name}</h4>
+          <span className="dish-price">{formatPrice(item.price)}</span>
         </div>
-      )}
-      <div className="menu-item-body">
-        <div className="menu-item-top">
-          <h4 className="menu-item-name">{item.name}</h4>
-          <span className="menu-dots" aria-hidden="true" />
-          <span className="menu-item-price">{formatPrice(item.price)}</span>
-        </div>
-        {item.description && <p className="menu-item-desc">{item.description}</p>}
+        {item.description && <p className="dish-desc">{item.description}</p>}
       </div>
     </article>
   );
@@ -46,13 +50,14 @@ export default function MenuSection() {
             <h2>Everything, <em>cooked to order</em></h2>
             <p>
               Starters, soups, doner kebabs, charcoal grills, wraps and something
-              sweet to finish. Prices checked against the live Uber Eats listing.
+              sweet to finish.
             </p>
             <div className="menu-note">
               <b><Info size={13} style={{ verticalAlign: '-2px', marginRight: '0.3rem' }} /> Good to know</b>
-              Prices are taken from the Uber Eats listing where the dish is shown there.
-              Fish, chocolate baklava and a few canned drinks appear on the Just Eat listing.
-              Delivery prices can differ, so do check the platform when you order.
+              All prices are shown in pounds sterling. Dishes marked
+              &ldquo;illustrative image&rdquo; use representative photography;
+              unmarked photographs are of dishes served at 696 Mangal.
+              Please confirm current prices when ordering.
             </div>
           </aside>
 
@@ -76,22 +81,24 @@ export default function MenuSection() {
                 <h3>{activeCat.label}</h3>
                 <span>{items.length} dishes</span>
               </div>
-              {items.map((item) => (
-                <MenuItem key={item.name} item={item} />
-              ))}
+              <div className="menu-grid">
+                {items.map((item) => (
+                  <DishCard key={item.name} item={item} />
+                ))}
+              </div>
             </div>
 
             <div className="menu-foot reveal">
               <p>
-                <b>Hungry already?</b>
-                Order the full menu for delivery or collection on Uber Eats and Just Eat.
+                <b>Ready to order?</b>
+                Continue online to order, or call us on {SITE.phoneDisplay}.
               </p>
               <div style={{ display: 'flex', gap: '0.8rem', flexWrap: 'wrap' }}>
-                <a className="btn btn-gold" href={SITE.ubereats} target="_blank" rel="noopener noreferrer">
-                  Uber Eats <ArrowUpRight size={15} />
+                <a className="btn btn-gold" href={SITE.orderUrl} target="_blank" rel="noopener noreferrer">
+                  Order Online <ArrowUpRight size={15} />
                 </a>
-                <a className="btn btn-outline-light" href={SITE.justeat} target="_blank" rel="noopener noreferrer">
-                  Just Eat <ArrowUpRight size={15} />
+                <a className="btn btn-outline-light" href={SITE.phoneHref}>
+                  <Phone size={15} /> Call Us
                 </a>
               </div>
             </div>

@@ -28,8 +28,8 @@ export default function Footer() {
           <div>
             <h4>Order Online</h4>
             <ul>
-              <li><a href={SITE.ubereats} target="_blank" rel="noopener noreferrer">Uber Eats <ArrowUpRight size={13} style={{ verticalAlign: '-1px' }} /></a></li>
-              <li><a href={SITE.justeat} target="_blank" rel="noopener noreferrer">Just Eat <ArrowUpRight size={13} style={{ verticalAlign: '-1px' }} /></a></li>
+              <li><a href={SITE.orderUrl} target="_blank" rel="noopener noreferrer">Order Online <ArrowUpRight size={13} style={{ verticalAlign: '-1px' }} /></a></li>
+              <li><a href={SITE.phoneHref}><Phone size={13} style={{ verticalAlign: '-1px', marginRight: '0.3rem' }} />{SITE.phoneDisplay}</a></li>
             </ul>
           </div>
 

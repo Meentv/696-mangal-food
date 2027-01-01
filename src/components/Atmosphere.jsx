@@ -3,9 +3,9 @@ import { SITE } from '../data/site';
 
 const FACTS = [
   ['Find us', '696 Fulham Road, SW6 5SA'],
-  ['Eating in', 'Tables inside, plus seats out front'],
-  ['Takeaway', 'Wrap up and go, or order ahead'],
-  ['Delivery', 'Via Uber Eats and Just Eat'],
+  ['At the restaurant', 'Eat in or take away'],
+  ['From the kitchen', 'Charcoal grill dishes and doner kebabs'],
+  ['Ordering', 'Online, or call the restaurant'],
 ];
 
 export default function Atmosphere() {
@@ -13,15 +13,12 @@ export default function Atmosphere() {
     <section className="section section-dark" style={{ paddingTop: 0 }} id="atmosphere">
       <div className="container">
         <div className="atmo-grid">
-          <div className="atmo-video reveal">
-            <video
-              autoPlay muted loop playsInline preload="metadata"
-              poster="/images/exterior-video-poster.jpg"
-              aria-label="Film of the 696 Mangal storefront on Fulham Road"
-            >
-              <source src="/video/exterior.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
+          <div className="atmo-media reveal">
+            <img
+              src="/images/exterior-video-poster.jpg"
+              alt="696 Mangal on Fulham Road, seen from across the street"
+              loading="lazy"
+            />
             <span className="atmo-video-tag"><MapPin size={13} style={{ verticalAlign: '-2px' }} /> Fulham Road, SW6</span>
           </div>
 
@@ -30,9 +27,8 @@ export default function Atmosphere() {
             <h2 style={{ marginTop: '1rem' }}>On Fulham Road, <em>in Parsons Green</em></h2>
             <p>
               You will spot the gold 696 Mangal lettering from down the street.
-              Step inside for the counter, the grill and the display of skewers
-              ready to go over the coals, or grab a table outside and watch
-              Fulham Road go by.
+              Inside, the menu is built around the charcoal grill: doner kebabs,
+              shish skewers and kofte, with Turkish starters to begin.
             </p>
             <ul className="atmo-facts">
               {FACTS.map(([k, v]) => (

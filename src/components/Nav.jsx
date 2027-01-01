@@ -37,7 +37,7 @@ export default function Nav() {
 
           <a
             className="btn btn-gold nav-cta nav-cta-desktop"
-            href={SITE.ubereats}
+            href={SITE.orderUrl}
             target="_blank" rel="noopener noreferrer"
           >
             Order Online <ArrowUpRight size={15} />
@@ -63,8 +63,8 @@ export default function Nav() {
           ))}
         </nav>
         <div className="drawer-order">
-          <a className="btn btn-gold" href={SITE.ubereats} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)} style={{ borderBottom: 'none', fontFamily: 'var(--sans)', fontSize: '0.82rem' }}>
-            Order on Uber Eats
+          <a className="btn btn-gold" href={SITE.orderUrl} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)} style={{ borderBottom: 'none', fontFamily: 'var(--sans)', fontSize: '0.82rem' }}>
+            Order Online
           </a>
           <a className="btn btn-outline-light" href={SITE.phoneHref} style={{ borderBottom: 'none', fontFamily: 'var(--sans)', fontSize: '0.82rem' }}>
             <Phone size={15} /> Call Us
