@@ -8,8 +8,10 @@ export const SITE = {
     'https://www.google.com/maps/dir/?api=1&destination=696+Fulham+Road,+London+SW6+5SA',
   mapEmbed:
     'https://www.openstreetmap.org/export/embed.html?bbox=-0.2090%2C51.4740%2C-0.1920%2C51.4855&layer=mapnik&marker=51.4798%2C-0.2006',
-  ubereats: 'https://www.ubereats.com/gb/store/696-mangal/R6wwB1gKT6madVqQdGBVRA',
-  justeat: 'https://www.just-eat.co.uk/restaurants-696-mangal—fulham-fulham/menu',
+  // Confirmed ordering destination. The brand name is never shown in platform
+  // wording; buttons simply read "Order Online".
+  orderUrl: 'https://www.ubereats.com/gb/store/696-mangal/R6wwB1gKT6madVqQdGBVRA',
+  reviewsUrl: 'https://restaurantguru.com/696-Mangal-London/reviews',
 };
 
 export const NAV_LINKS = [
@@ -17,5 +19,6 @@ export const NAV_LINKS = [
   { label: 'Our Story', href: '#story' },
   { label: 'Menu', href: '#menu' },
   { label: 'Gallery', href: '#gallery' },
+  { label: 'Reviews', href: '#reviews' },
   { label: 'Contact', href: '#contact' },
 ];

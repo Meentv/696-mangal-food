@@ -7,19 +7,18 @@ export function OrderBand() {
       <div className="container" style={{ padding: 'clamp(3.5rem, 7vw, 5.5rem) 0' }}>
         <div className="order-grid">
           <div className="reveal">
-            <h2>Order 696 Mangal <em style={{ color: '#ffe9c4' }}>to your door</em></h2>
+            <h2>Bring 696 Mangal <em style={{ color: '#ffe9c4' }}>home</em></h2>
             <p>
-              The full menu, from mixed grills to baklava, is available for delivery
-              and collection through our ordering platforms. Pick your favourite and
-              we will take care of the rest.
+              Mixed grills, doner wraps and baklava, ready to order online.
+              Choose Order Online to continue to booking your meal.
             </p>
           </div>
           <div className="order-actions reveal" data-delay="1">
-            <a className="btn btn-cream" href={SITE.ubereats} target="_blank" rel="noopener noreferrer">
-              Order on Uber Eats <ArrowUpRight size={15} />
+            <a className="btn btn-cream" href={SITE.orderUrl} target="_blank" rel="noopener noreferrer">
+              Order Online <ArrowUpRight size={15} />
             </a>
-            <a className="btn btn-outline-cream" href={SITE.justeat} target="_blank" rel="noopener noreferrer">
-              Order on Just Eat <ArrowUpRight size={15} />
+            <a className="btn btn-outline-cream" href={SITE.phoneHref}>
+              <Phone size={15} /> {SITE.phoneDisplay}
             </a>
           </div>
         </div>
@@ -37,8 +36,8 @@ export function Contact() {
             <p className="eyebrow">Visit Us</p>
             <h2 style={{ margin: '1rem 0 0.6rem' }}>Find us on <em>Fulham Road</em></h2>
             <p className="lede">
-              We are on the Fulham Road in Parsons Green, Fulham. Pop in for a
-              sit-down grill, or call ahead for takeaway.
+              We are on the Fulham Road in Parsons Green, Fulham. Pop in to eat
+              in, or call ahead for takeaway.
             </p>
 
             <div className="contact-facts">
@@ -68,11 +67,11 @@ export function Contact() {
             </div>
 
             <div className="contact-actions">
-              <a className="btn btn-dark" href={SITE.ubereats} target="_blank" rel="noopener noreferrer">
-                Order on Uber Eats <ArrowUpRight size={15} />
+              <a className="btn btn-dark" href={SITE.orderUrl} target="_blank" rel="noopener noreferrer">
+                Order Online <ArrowUpRight size={15} />
               </a>
-              <a className="btn btn-line" href={SITE.justeat} target="_blank" rel="noopener noreferrer">
-                Order on Just Eat <ArrowUpRight size={15} />
+              <a className="btn btn-line" href={SITE.phoneHref}>
+                <Phone size={15} /> Call Us
               </a>
             </div>
           </div>
